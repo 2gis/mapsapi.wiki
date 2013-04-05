@@ -1,4 +1,4 @@
-`
+```bash
 proxy_cache_path /var/cache/nginx/maps.api levels=1:2 keys_zone=statcache:15m inactive=60m max_size=500m;
 
 server {
@@ -33,4 +33,4 @@ server {
         }
 
 }
-`
+```
