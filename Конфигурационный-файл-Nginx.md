@@ -4,6 +4,7 @@ proxy_cache_path /var/cache/nginx/maps.api levels=1:2
                  inactive=60m max_size=500m;
 
 server {
+
         listen 80;
         server_name maps.api.dev.kiev.test;
 
