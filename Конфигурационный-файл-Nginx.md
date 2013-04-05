@@ -1,3 +1,5 @@
+## Пример конфига (рабочий вариант, но в большинствен своем не верный)
+
 ```bash
 proxy_cache_path /var/cache/nginx/maps.api levels=1:2 
                  keys_zone=statcache:15m 
