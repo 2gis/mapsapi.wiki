@@ -1,8 +1,12 @@
 ```bash
-proxy_cache_path /var/cache/nginx/maps.api levels=1:2 keys_zone=statcache:15m inactive=60m max_size=500m;
+proxy_cache_path /var/cache/nginx/maps.api 
+                 levels=1:2 
+                 keys_zone=statcache:15m 
+                 inactive=60m 
+                 max_size=500m;
 
 server {
-        listen   80;
+        listen 80;
         server_name maps.api.dev.kiev.test;
 
         location / {
@@ -25,10 +29,10 @@ server {
 
                 proxy_cache_key $host$uri#is_args$args;
 
-                proxy_cache     statcache;
-                proxy_cache_valid  200 302 304 10m;
-                proxy_cache_valid  301 1h;
-                proxy_cache_valid  any 1m;
+                proxy_cache statcache;
+                proxy_cache_valid 200 302 304 10m;
+                proxy_cache_valid 301 1h;
+                proxy_cache_valid any 1m;
 
         }
 
