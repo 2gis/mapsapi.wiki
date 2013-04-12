@@ -29,6 +29,8 @@ sudo apt-get install nodejs
 brew install node
 ```
 
+***
+
 # Установка PhantomJS
 
 ## Ubuntu 12.04
