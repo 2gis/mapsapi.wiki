@@ -1,6 +1,7 @@
 ## Установка Node.js
 
-### Using source code
+### Ubuntu
+#### Using source code
 ```bash
 sudo apt-get install python g++ curl libssl-dev make
 wget http://nodejs.org/dist/v0.10.4/node-v0.10.4.tar.gz
@@ -11,7 +12,7 @@ make
 sudo make install
 ```
 
-### Using deb-package
+#### Using deb-package
 ```bash
 sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:jerome-etienne/neoip
