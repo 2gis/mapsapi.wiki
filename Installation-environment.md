@@ -1,9 +1,11 @@
+## Установка Node.js
+
 ### Using source code
 ```bash
 sudo apt-get install python g++ curl libssl-dev make
-wget http://nodejs.org/dist/v0.8.21/node-v0.8.21.tar.gz
-tar -xzf node-v0.8.21.tar.gz
-cd node-v0.8.21/
+wget http://nodejs.org/dist/v0.10.4/node-v0.10.4.tar.gz
+tar -xzf node-v0.10.4.tar.gz
+cd node-v0.10.4/
 ./configure
 make
 sudo make install
@@ -17,7 +19,7 @@ sudo apt-get update
 sudo apt-get install nodejs
 ```
 
-## Установка phantomjs
+## Установка PhantomJS
 
 **Ubuntu 12.04**
 ```bash
