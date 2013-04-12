@@ -1,7 +1,7 @@
 # Установка Node.js
 
 ## Ubuntu
-### Using source code (check new version in nodejs.org)
+### Using source code
 ```bash
 sudo apt-get install python g++ curl libssl-dev make
 wget http://nodejs.org/dist/v0.10.4/node-v0.10.4.tar.gz
