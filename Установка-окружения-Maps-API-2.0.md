@@ -1,4 +1,5 @@
-# Установка NodeJS
+Для работы приложения необходимы установленные Node.js и PhantomJS
+# Установка Node.js
 ## Ubuntu
 ### Using source code
 ```bash
