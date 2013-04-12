@@ -1,4 +1,23 @@
-### Установка phantomjs
+### Using source code
+```bash
+sudo apt-get install python g++ curl libssl-dev make
+wget http://nodejs.org/dist/v0.8.21/node-v0.8.21.tar.gz
+tar -xzf node-v0.8.21.tar.gz
+cd node-v0.8.21/
+./configure
+make
+sudo make install
+```
+
+### Using deb-package
+```bash
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:jerome-etienne/neoip
+sudo apt-get update
+sudo apt-get install nodejs
+```
+
+## Установка phantomjs
 
 **Ubuntu 12.04**
 ```bash
