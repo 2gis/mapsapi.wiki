@@ -1,7 +1,7 @@
-## Установка Node.js
+# Установка Node.js
 
-### Ubuntu
-#### Using source code
+## Ubuntu
+### Using source code
 ```bash
 sudo apt-get install python g++ curl libssl-dev make
 wget http://nodejs.org/dist/v0.10.4/node-v0.10.4.tar.gz
@@ -12,25 +12,25 @@ make
 sudo make install
 ```
 
-#### Using deb-package
+### Using deb-package
 ```bash
 sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:jerome-etienne/neoip
 sudo apt-get update
 sudo apt-get install nodejs
 ```
-### Mac OS X
-#### Using package
+## Mac OS X
+### Using package
 [Simply download Macintosh Installer](http://nodejs.org/download/)
 
-#### Using homebrew
+### Using homebrew
 ```bash
 brew install node
 ```
 
-## Установка PhantomJS
+# Установка PhantomJS
 
-**Ubuntu 12.04**
+## Ubuntu 12.04
 ```bash
 cd /usr/local/share
 sudo wget http://phantomjs.googlecode.com/files/phantomjs-1.8.1-linux-x86_64.tar.bz2
