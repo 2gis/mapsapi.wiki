@@ -1,4 +1,4 @@
-# Установка NodeJS
+## Установка NodeJS
 ## Ubuntu
 ### Using source code
 ```bash
