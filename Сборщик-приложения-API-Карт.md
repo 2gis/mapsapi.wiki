@@ -15,8 +15,8 @@ grunt build
 
 Результат (файлы игнорируются git):
 
-* _dist/dg-map-custom-src.js_ – исходный код
-* _dist/dg-map-custom.js_ – минимизированный код
+* _dist/dg-map-custom-src.js_ (исходный код)
+* _dist/dg-map-custom.js_ (минимизированный код)
 
 
 #### Cборка кастомного варианта API с указанием имён необходимых модулей:
@@ -34,8 +34,8 @@ grunt build -m Core,TileLayer,JSONP
 
 Результат (файлы игнорируются git):
 
-* _dist/dg-map-custom-src.js_ – исходный код
-* _dist/dg-map-custom.js_ – минимизированный код
+* _dist/dg-map-custom-src.js_ (исходный код)
+* _dist/dg-map-custom.js_ (минимизированный код)
 
 #### Cборка кастомного варианта API по заранее описаным пакетами:
 
@@ -54,8 +54,8 @@ grunt build -p base
 
 Результат (файлы игнорируются git):
 
-* _dist/dg-map-custom-src.js_ – исходный код
-* _dist/dg-map-custom.js_ – минимизированный код
+* _dist/dg-map-custom-src.js_ (исходный код)
+* _dist/dg-map-custom.js_ (минимизированный код)
 
 #### Для обновления полных публичных сборок (которые доступны в папке dist) выполните следующие команды:
 
@@ -65,5 +65,5 @@ grunt build -p public
 
 Результат (файлы находятся в индексе git):
 
-* _dist/dg-map-src.js_ – исходный код
-* _dist/dg-map.js_ – минимизированный код
+* _dist/dg-map-src.js_ (исходный код)
+* _dist/dg-map.js_ (минимизированный код)
