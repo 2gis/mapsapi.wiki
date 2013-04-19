@@ -32,6 +32,14 @@ sudo apt-get install nodejs
 
 ***
 
+# Установка Grunt
+```bash
+npm install -g grunt-cli
+npm install
+```
+
+***
+
 # Установка PhantomJS
 
 ## Mac OS X
