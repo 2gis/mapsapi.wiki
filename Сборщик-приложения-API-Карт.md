@@ -6,6 +6,22 @@
 * _deps.js_ – Список зависимостей для модулей (Leaflet и DG)
 * _hintrc.js_ – Настройки проверки JSLint
 
+## Проверка исходного кода с помощью JSHint
+```bash
+grunt lint
+```
+
+В случае ошибки показывает путь к файлу, номер строки, колонки и сообщение. Например:
+
+```bash
+./src/ProjectDetector/src/ProjectDetector.js  line 13 col 23	 Missing space after ':'.
+./src/ProjectDetector/src/ProjectDetector.js  line 17 col 13	 Missing space after ':'.
+./src/ProjectDetector/src/ProjectDetector.js  line 18 col 13	 Missing space after ':'.
+```
+
+[JSHint]: http://jshint.com/docs/
+
+## Сборка
 
 #### Базовая команда, результатом которой будет максимально полная сборка API:
 
