@@ -152,3 +152,21 @@ Compressing CSS...
 
 Build successfully completed!
 ```
+
+## Запуск веб-сервиса для раздачи собранного АПИ
+### Запуск
+
+```bash
+node app
+```
+
+Результат:
+
+```bash
+Load source files successfully completed
+Maps API 2.0 server listening on port 3000
+```
+
+После запуска приложение доступно по локальному адресу:
+    
+[http://127.0.0.1:3000/](http://127.0.0.1:3000/)
