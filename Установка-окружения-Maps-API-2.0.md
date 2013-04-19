@@ -4,6 +4,11 @@
 ### Using package
 [Simply download Macintosh Installer](http://nodejs.org/download/)
 
+### Using homebrew
+```bash
+brew install node
+```
+
 ## Ubuntu
 ### Using source code
 ```bash
@@ -23,11 +28,6 @@ sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:jerome-etienne/neoip
 sudo apt-get update
 sudo apt-get install nodejs
-```
-
-### Using homebrew
-```bash
-brew install node
 ```
 
 ***
