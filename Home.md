@@ -1,5 +1,4 @@
 * **[Структура папок в репозитории](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-папок-в-репозитории)**
-* **[Сборщик приложения API Карт](https://github.com/yarikos/DG.MapsAPI/wiki/Сборщик-приложения-API-Карт)**
-* **[Автотесты для приложения](https://github.com/yarikos/DG.MapsAPI/wiki/Автотесты-для-приложения)**
-* **[Генерация и структура документации](#)**
-* **[Демо API Карт](#)**
+* **[Сборка API Карт](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)**
+* **[Unit-тесты](https://github.com/yarikos/DG.MapsAPI/wiki/Unit-тесты)**
+* **[Генерация и структура документации](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)**
