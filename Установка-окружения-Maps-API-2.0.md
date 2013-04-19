@@ -35,6 +35,8 @@ sudo apt-get install nodejs
 # Установка PhantomJS
 
 ## Mac OS X
+### Download from site
+Simply [download](http://phantomjs.org/download.html) archive and extract (unzip) the content.
 ### Using homebrew
 ```bash
 brew update && brew install phantomjs
