@@ -1,5 +1,9 @@
 **Описание способов установки:**
 # Установка Node.js
+## Mac OS X
+### Using package
+[Simply download Macintosh Installer](http://nodejs.org/download/)
+
 ## Ubuntu
 ### Using source code
 ```bash
@@ -20,9 +24,6 @@ sudo add-apt-repository ppa:jerome-etienne/neoip
 sudo apt-get update
 sudo apt-get install nodejs
 ```
-## Mac OS X
-### Using package
-[Simply download Macintosh Installer](http://nodejs.org/download/)
 
 ### Using homebrew
 ```bash
