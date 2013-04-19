@@ -67,3 +67,72 @@ grunt build -p public
 
 * _dist/dg-map-src.js_ (исходный код)
 * _dist/dg-map.js_ (минимизированный код)
+
+##### Описание вывода в консоль
+
+При выполнении сборки весь процесс сопровождается выводом сообщений к консоль.
+
+Пример:
+
+```bash
+Build modules:
+  * Core
+  * EPSG3395
+  * TileLayer
+  * TileLayerWMS
+  * TileLayerCanvas
+  * ImageOverlay
+  * Marker
+  * DivIcon
+  * Popup
+  * LayerGroup
+  * FeatureGroup
+  * Path
+  * PathVML
+  + Polyline (deps of PathCanvas)
+  + Polygon (deps of PathCanvas)
+  + Circle (deps of PathCanvas)
+  * PathCanvas
+  * MultiPoly
+  * Rectangle
+  * CircleMarker
+  * VectorsCanvas
+  * GeoJSON
+  * MapDrag
+  * MouseZoom
+  + MapAnimationZoom (deps of TouchZoom)
+  * TouchZoom
+  * BoxZoom
+  * Keyboard
+  * MarkerDrag
+  * ControlZoom
+  * ControlAttrib
+  * ControlScale
+  * ControlLayers
+  * AnimationPan
+  * AnimationTimer
+  * AnimationZoom
+  * Geolocation
+  * DGCore
+  * DGLayer
+  * JSONP
+  * ProjectDetector
+  * Localization
+  * DGControlZoom
+
+Concatenating JS in 42 modules...
+
+Concatenating CSS in 2 modules...
+
+Compressing JS...
+
+   Uncompressed size: 208.0 KB
+   Compressed size:   116.6 KB
+
+Compressing CSS...
+
+   Uncompressed size: 15.4 KB
+   Compressed size:   12.2 KB
+
+Build successfully completed!
+```
