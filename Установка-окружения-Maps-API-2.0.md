@@ -33,6 +33,12 @@ brew install node
 
 # Установка PhantomJS
 
+## Mac OS X
+### Using homebrew
+```bash
+brew update && brew install phantomjs
+```
+
 ## Ubuntu 12.04
 ```bash
 cd /usr/local/share
