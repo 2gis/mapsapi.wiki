@@ -1,4 +1,13 @@
 * **[Структура репозитория](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-репозитория)**
 * **[Сборка API Карт](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)**
+ * [Возможности](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
+ * [Конфигурация](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
+ * [Проверка исходного кода с помощью JSHint](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
+ * [Сборка](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
+ * [Запуск веб-сервиса для раздачи собранного АПИ](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
 * **[Unit-тесты](https://github.com/yarikos/DG.MapsAPI/wiki/Unit-тесты)**
+ * [Структура файлов с тестами](https://github.com/yarikos/DG.MapsAPI/wiki/Unit-тесты)
+ * [Запуск тестов](https://github.com/yarikos/DG.MapsAPI/wiki/Unit-тесты)
 * **[Генерация и структура документации](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)**
+ * [Структура файлов с документацией](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)
+ * [Генерация документации](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)
