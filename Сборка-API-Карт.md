@@ -55,7 +55,7 @@ grunt build -m Core,TileLayer,JSONP
 grunt build -p build_name
 ```
 
-где _build_name_ - имя сборки. Доступные пакеты: _base, standart, full_.
+где _build_name_ - имя сборки. Доступные пакеты: _base, standard, full, online_.
 Описание пакетов находится в файле _build/packs.js_.
 
 Пример:
