@@ -48,10 +48,6 @@ grunt build -m Module1,Module2,Module3
 grunt build -m Core,TileLayer,JSONP
 ```
 
-Результат (файлы игнорируются git):
-
-* _dist/dg-map-custom-src.js_ (исходный код)
-* _dist/dg-map-custom.js_ (минимизированный код)
 
 #### Cборка кастомного варианта API по заранее описаным пакетами:
 
