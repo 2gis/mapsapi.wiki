@@ -40,7 +40,7 @@ grunt build
 ```bash
 grunt build -m Module1,Module2,Module3
 ```
-где _Module1,Module2,Module3_ - имя модулей API. 
+где _Module1,Module2,Module3_ - имена модулей API. 
 
 Пример:
 
