@@ -112,7 +112,8 @@ Build modules:
   * GeoJSON
   * MapDrag
   * MouseZoom
-  + MapAnimationZoom (deps of TouchZoom)
+  + AnimationPan (deps of AnimationZoom)
+  + AnimationZoom (deps of TouchZoom)
   * TouchZoom
   * BoxZoom
   * Keyboard
@@ -121,16 +122,15 @@ Build modules:
   * ControlAttrib
   * ControlScale
   * ControlLayers
-  * AnimationPan
   * AnimationTimer
-  * AnimationZoom
   * Geolocation
+  + DGDivIcon (deps of DGCore)
   * DGCore
   * DGLayer
   * JSONP
   * ProjectDetector
   * Localization
-  * DGControlZoom
+
 
 Concatenating JS in 42 modules...
 
