@@ -5,7 +5,7 @@ server {
     root /var/www/applications/mapsapi2/public;
 
 
-    location / {
+    location /2.0 {
         proxy_pass http://127.0.0.1:3000;
         proxy_set_header Host $host;
     }
