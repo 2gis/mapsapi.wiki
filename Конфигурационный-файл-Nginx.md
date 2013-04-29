@@ -1,3 +1,4 @@
+```
 proxy_cache_path /var/cache/nginx/mapsapi2 levels=1:2 keys_zone=mapsapi2:15m inactive=60m max_size=500m;
 server {
         listen          80;
@@ -72,3 +73,4 @@ server {
         }
 
 }
+```
