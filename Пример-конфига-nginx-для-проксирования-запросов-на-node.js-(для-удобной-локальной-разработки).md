@@ -9,7 +9,7 @@ server {
     location /2.0 {
         alias           /var/www/applications/mapsapi2/public;
         index           index.html;
-        location ~ /2.0/(css|js)$ {
+        location ~ ^/2.0/(css|js)$ {
             proxy_pass http://127.0.0.1:3000;
             proxy_set_header Host $host;
         }
