@@ -1,13 +1,18 @@
 ```
 server {
     listen       80;
-    server_name  mapsapi2.local;
+    server_name  maps.api.2gis.ru;
     root /var/www/applications/mapsapi2/public;
-
+    access_log /var/log/nginx/mapsapi2/access.log;
+    error_log /var/log/nginx/mapsapi2/error.log;
 
     location /2.0 {
-        proxy_pass http://127.0.0.1:3000;
-        proxy_set_header Host $host;
+        alias           /var/www/applications/mapsapi2/public;
+        index           index.html;
+        location ~ /2.0/(css|js)$ {
+            proxy_pass http://127.0.0.1:3000;
+            proxy_set_header Host $host;
+        }
     }
 }
 ```
