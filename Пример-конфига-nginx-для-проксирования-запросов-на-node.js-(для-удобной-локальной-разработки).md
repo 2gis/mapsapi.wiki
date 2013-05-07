@@ -4,6 +4,10 @@
 ```
 2. Добавляем виртуальный хост nginx:
 ```
+sudo touch /etc/nginx/sites-available/mapsapi2.conf
+```
+с такими настройками:
+```
 server {
     listen       80;
     server_name  maps.api.2gis.ru;
