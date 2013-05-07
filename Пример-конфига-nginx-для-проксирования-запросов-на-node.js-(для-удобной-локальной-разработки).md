@@ -30,3 +30,6 @@ server {
 sudo ln -s /etc/nginx/sites-available/mapsapi2.conf /etc/nginx/sites-enabled/mapsapi2.conf
 ```
 4. Рестартуем nginx
+```
+sudo service nginx restart
+```
