@@ -31,7 +31,7 @@ sudo ln -s /etc/nginx/sites-available/mapsapi2.conf /etc/nginx/sites-enabled/map
 ```
 4. Проверяем корректность конфигурации nginx:
 ```
-sudo /etc/init.d/nginx -t
+sudo nginx -t
 ```
 5. Рестартуем nginx
 ```
