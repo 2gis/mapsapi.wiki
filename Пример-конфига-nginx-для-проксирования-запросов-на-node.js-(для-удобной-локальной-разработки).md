@@ -21,4 +21,8 @@ server {
     }
 }
 ```
-3. Рестартуем nginx
+3. Создаем симлинк
+```
+cd /etc/nginx/sites-enabled && sudo ln -s /etc/nginx/sites-available/mapsapi2.conf .
+```
+4. Рестартуем nginx
