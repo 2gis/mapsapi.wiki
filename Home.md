@@ -1,4 +1,5 @@
 * **[Структура репозитория](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-репозитория)**
+ * [Добавление плагинов](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-репозитория#-)
 * **[Сборка API Карт](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)**
  * [Возможности](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
  * [Конфигурация](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
