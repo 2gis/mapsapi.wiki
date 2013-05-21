@@ -13,4 +13,4 @@
 * **[Генерация и структура документации](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)**
  * [Структура файлов с документацией](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)
  * [Генерация документации](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)
- * [CodeStyle](https://github.com/yarikos/DG.MapsAPI/wiki/CodeStyle)
+* [CodeStyle](https://github.com/yarikos/DG.MapsAPI/wiki/CodeStyle)
