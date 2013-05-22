@@ -1,2 +1,2 @@
 * Основные требования к коду обеспечиваются и описаны в конфигурационном файле jsHint ([пример](https://github.com/yarikos/DG.MapsAPI/blob/master/src/DGCore/DGCore.js))
-* Комментарии оформляются в соответствии со стилем принятым в Leaflet ([пример](https://github.com/yarikos/DG.MapsAPI/blob/master/src/DGLocale/src/DGLocale.js))
+* Комментарии оформляются в соответствии со стилем принятым в Leaflet ([пример](https://github.com/yarikos/DG.MapsAPI/blob/master/vendors/leaflet/src/map/Map.js))
