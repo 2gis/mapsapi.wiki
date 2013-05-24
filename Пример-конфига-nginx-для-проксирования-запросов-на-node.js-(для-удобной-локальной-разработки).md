@@ -1,6 +1,6 @@
 1. Прописываем в хостах:
 ```
-127.0.0.1    maps.api.2gis.ru
+127.0.0.1    maps.api.2gis.dev
 ```
 2. Добавляем виртуальный хост nginx:
 ```
@@ -10,7 +10,7 @@ sudo touch /etc/nginx/sites-available/mapsapi2.conf
 ```
 server {
     listen       80;
-    server_name  maps.api.2gis.ru;
+    server_name  maps.api.2gis.ru maps.api.2gis.dev;
     root /var/www/applications/mapsapi2/public;
     access_log /var/log/nginx/mapsapi2/access.log;
     error_log /var/log/nginx/mapsapi2/error.log;
@@ -37,3 +37,5 @@ sudo nginx -t
 ```
 sudo service nginx restart
 ```
+5. Заходим
+`http://maps.api.2gis.dev/2.0/local.html`
