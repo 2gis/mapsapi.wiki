@@ -167,7 +167,7 @@ Maps API 2.0 server listening on port 3000
     
 [http://127.0.0.1:3000/](http://127.0.0.1:3000/)
 
-Конфигурация веб-сервиса описывается в файле [config.main.json](https://github.com/yarikos/DG.MapsAPI/blob/master/config.main.json), в котором заданы настройки по умолчанию, для переопределения параметров по умолчанию необходимо создать файл config.local.json и переопределить нужные параметры, например:
+Конфигурация веб-сервиса описывается в файле [config.main.json](https://github.com/yarikos/DG.MapsAPI/blob/master/config.main.json), в котором заданы настройки по умолчанию, для переопределения параметров по умолчанию необходимо создать аналогичный файл config.local.json и переопределить нужные параметры, например:
 
     {
         "BASE_URL": "http://maps.api.2gis.local/2.0"
