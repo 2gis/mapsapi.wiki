@@ -1,6 +1,7 @@
 * **[Структура репозитория](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-репозитория)**
  * [Cкины](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-репозитория#-)
  * [Добавление плагинов](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-репозитория#--1)
+ * [Подключение шаблонов](https://github.com/yarikos/DG.MapsAPI/wiki/Структура-репозитория#--2)
 * **[Сборка API Карт](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)**
  * [Возможности](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
  * [Конфигурация](https://github.com/yarikos/DG.MapsAPI/wiki/Сборка-API-Карт)
