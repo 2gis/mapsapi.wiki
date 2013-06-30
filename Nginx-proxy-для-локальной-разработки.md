@@ -1,4 +1,6 @@
-1. Прописываем в хостах:
+Пример настройки nginx для проксирования запросов на node.js (для удобной локальной разработки):
+
+1. Прописываем в /etc/hosts:
 ```
 127.0.0.1    maps.api.2gis.dev
 ```
@@ -25,7 +27,7 @@ server {
     }
 }
 ```
-3. Создаем симлинк
+3. Создаем symlink
 ```
 sudo ln -s /etc/nginx/sites-available/mapsapi2.conf /etc/nginx/sites-enabled/mapsapi2.conf
 ```
@@ -33,7 +35,7 @@ sudo ln -s /etc/nginx/sites-available/mapsapi2.conf /etc/nginx/sites-enabled/map
 ```
 sudo nginx -t
 ```
-5. Рестартуем nginx
+5. Перезапускаем nginx
 ```
 sudo service nginx restart
 ```
