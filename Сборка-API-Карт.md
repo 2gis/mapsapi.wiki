@@ -64,13 +64,13 @@ grunt build -p package_name
 grunt build -p standard
 ```
 
-#### Для обновления полной публичной сборки (которая хранятся в git-репозитории) необходимо выполнить команду:
+#### Полная публичная сборка:
 
 ```bash
 grunt build -p public
 ```
 
-Результат:
+Результат (файлы хранятся в git):
 
 * _public/js/dg-map-src.js_ (исходный js код)
 * _public/js/dg-map.js_ (минимизированный js код)
