@@ -53,10 +53,10 @@ grunt build -m DGFullscreen,DGJSONP
 #### Cборка API по заранее описанным пакетами:
 
 ```bash
-grunt build -p build_name
+grunt build -p package_name
 ```
 
-где _build_name_ - имя пакета. Список и описание доступных пакетов находится в файле _[build/packs.js](https://github.com/2gis/maps-api-2.0/blob/master/build/packs.js)_.
+где _package_name_ - имя пакета. Список и описание доступных пакетов находится в файле _[build/packs.js](https://github.com/2gis/maps-api-2.0/blob/master/build/packs.js)_.
 
 Пример:
 
