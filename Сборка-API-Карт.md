@@ -33,8 +33,12 @@ grunt build
 
 * _public/js/dg-map-custom-src.js_ (исходный js код)
 * _public/js/dg-map-custom.js_ (минимизированный js код)
-* _public/css/dg-map-custom-src.css_ (исходный css код)
-* _public/css/dg-map-custom.css_ (минимизированный css код)
+* _public/css/dg-map-custom-src.css_ (исходный css код без хаков для IE8)
+* _public/css/dg-map-custom-src-full.css_ (исходный css код c хаками для IE8)
+* _public/css/dg-map-custom-src-ie.css_ (исходный css код хаков для IE8)
+* _public/css/dg-map-custom.css_ (минимизированный css код без хаков для IE8)
+* _public/css/dg-map-custom-full.css_ (минимизированный css код c хаками для IE8)
+* _public/css/dg-map-custom-ie.css_ (минимизированный css код хаков для IE8)
 
 
 #### Cборка API с указанием необходимых модулей:
@@ -74,8 +78,12 @@ grunt build -p public
 
 * _public/js/dg-map-src.js_ (исходный js код)
 * _public/js/dg-map.js_ (минимизированный js код)
-* _public/css/dg-map-src.css_ (исходный css код)
-* _public/css/dg-map.css_ (минимизированный css код)
+* _public/css/dg-map-src.css_ (исходный css код без хаков для IE8)
+* _public/css/dg-map-src-full.css_ (исходный css код c хаками для IE8)
+* _public/css/dg-map-src-ie.css_ (исходный css код хаков для IE8)
+* _public/css/dg-map.css_ (минимизированный css код без хаков для IE8)
+* _public/css/dg-map-full.css_ (минимизированный css код c хаками для IE8)
+* _public/css/dg-map-ie.css_ (минимизированный css код хаков для IE8)
 
 ##### Описание вывода в консоль
 
