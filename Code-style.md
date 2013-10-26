@@ -44,5 +44,27 @@
 
 * Обязательно используются атрибуты [Schema.org](http://schema.org/docs/gs.html#microdata_how)
 * Не желательно использовать "табличные" теги: table, tr, td, tbody
-* Запрещено использование устаревших тегов: font, blink и прочее.
+* Запрещено использование устаревших тегов: font, blink и прочее
 * У каждого тега, который будет иметь визуальное представление на странице, должен быть CSS класс (полное покрытие тегов классами)
+
+#### Структура
+* Должна использоваться методология БЭМ
+* Любая визуальная html нода должна быть покрыта CSS классом
+* Структура html должна быть семантичной и минимально зависеть от дизайна. Иными словами, по html коду должно быть всё понятно о содержимом страницы, но ничего не понятно о её дизайне
+
+Плохо:
+    <div class="outer-wrapper">
+        <div class="inner-wrapper">
+            <div class="right clerafix">Какой-то <span class="red">текст</span></div>
+        </div>
+    </div>
+
+Хорошо:
+    <article class="card card_type_org card_spec_edu" itemscope itemtype="http://schema.org/EducationalOrganization">
+        <header class="card__header">
+            <h1 class="card__name" itemprop="name">Школа №176</h1>
+        </header>
+        <address class="card__address" itemprop="streetAddress">Красный проспект, д. 348</address>
+    </article>
+
+Приветствуется минимизация DOM дерева (исключение всяких врапперов, обёрток, оболочек, разделителей, однопиксельных gif-файлов и т.п.).
