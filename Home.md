@@ -14,6 +14,6 @@
 * **[Генерация и структура документации](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)**
  * [Структура файлов с документацией](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)
  * [Генерация документации](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)
-* **Code Style**
+* **[Code Style](https://github.com/2gis/maps-api-2.0/wiki/Code-Style-%28js%29)**
 * [JS](https://github.com/2gis/maps-api-2.0/wiki/Code-Style-%28js%29)
-* [HTML/CSS](https://github.com/2gis/maps-api-2.0/wiki/Code-Style-%28html-css%29)
+* [HTML/CSS](https://github.com/2gis/maps-api-2.0/wiki/Code-Style-%28js%29)
