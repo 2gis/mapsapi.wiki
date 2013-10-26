@@ -68,17 +68,17 @@
 
 #### Общий пример
 
-    <div class="board">
-        <div class="board__list card-list">
-            <div class="filters">...</div>
-            <article class="card" itemscope itemtype="http://schema.org/EducationalOrganization">
-                <header class="card__header">
-                    <h1 class="card__name" itemprop="name">Школа №176</h1>
+    <div class="dg-board">
+        <div class="dg-board__list">
+            <div class="dg-filters">...</div>
+            <article class="dg-card" itemscope itemtype="http://schema.org/EducationalOrganization">
+                <header class="dg-card__header">
+                    <h1 class="dg-card__name" itemprop="name">Школа №176</h1>
                 </header>
-                <address class="card__address" itemprop="streetAddress">Красный проспект, д. 348</address>
+                <address class="dg-card__address" itemprop="streetAddress">Красный проспект, д. 348</address>
             </article>
-            <article class="card">...</article>
-            <article class="card">...</article>
+            <article class="dg-card">...</article>
+            <article class="dg-card">...</article>
         </div>
     </div>
 
