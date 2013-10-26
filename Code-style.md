@@ -53,6 +53,7 @@
 * Структура html должна быть семантичной и минимально зависеть от дизайна. Иными словами, по html коду должно быть всё понятно о содержимом страницы, но ничего не понятно о её дизайне
 
 Плохо:
+
     <div class="outer-wrapper">
         <div class="inner-wrapper">
             <div class="right clerafix">Какой-то <span class="red">текст</span></div>
@@ -60,6 +61,7 @@
     </div>
 
 Хорошо:
+
     <article class="card card_type_org card_spec_edu" itemscope itemtype="http://schema.org/EducationalOrganization">
         <header class="card__header">
             <h1 class="card__name" itemprop="name">Школа №176</h1>
