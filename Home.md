@@ -17,4 +17,4 @@
 * **[Code Style](https://github.com/2gis/maps-api-2.0/wiki/Code-style)**
  * [JS](https://github.com/2gis/maps-api-2.0/wiki/Code-style#js)
  * [HTML/CSS](https://github.com/2gis/maps-api-2.0/wiki/Code-style#htmlcss)
- * * 
+ * ** ыва 
