@@ -70,3 +70,19 @@
     </article>
 
 Приветствуется минимизация DOM дерева (исключение всяких врапперов, обёрток, оболочек, разделителей, однопиксельных gif-файлов и т.п.).
+
+#### Общий пример
+
+    <div class="board">
+        <div class="board__list card-list">
+            <div class="filters">...</div>
+            <article class="card" itemscope itemtype="http://schema.org/EducationalOrganization">
+                <header class="card__header">
+                    <h1 class="card__name" itemprop="name">Школа №176</h1>
+                </header>
+                <address class="card__address" itemprop="streetAddress">Красный проспект, д. 348</address>
+            </article>
+            <article class="card">...</article>
+            <article class="card">...</article>
+        </div>
+    </div>
