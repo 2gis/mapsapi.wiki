@@ -11,9 +11,9 @@
 * **[Unit-тесты](https://github.com/yarikos/DG.MapsAPI/wiki/Unit-тесты)**
  * [Структура файлов с тестами](https://github.com/yarikos/DG.MapsAPI/wiki/Unit-тесты)
  * [Запуск тестов](https://github.com/yarikos/DG.MapsAPI/wiki/Unit-тесты)
-* **[Генерация и структура документации](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)**
- * [Структура файлов с документацией](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)
- * [Генерация документации](https://github.com/yarikos/DG.MapsAPI/wiki/Генерация-и-структура-документации)
+* **[Генерация и структура документации](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)**
+ * [Структура файлов с документацией](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)
+ * [Генерация документации](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)
 * **Code Style**
 * [JS](https://github.com/2gis/maps-api-2.0/wiki/Code-Style-%28js%29)
 * [HTML/CSS](https://github.com/2gis/maps-api-2.0/wiki/Code-Style-%28html-css%29)
