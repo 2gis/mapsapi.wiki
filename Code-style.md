@@ -42,7 +42,7 @@
 
 Существующие теги и их назначение: http://www.w3.org/TR/html-markup/elements.html#elements
 
-* Обязательно используются атрибуты Schema.org http://confluence.dvlp.2gis.local/x/BQLJBQ
+* Обязательно используются атрибуты [Schema.org](http://schema.org/docs/gs.html#microdata_how)
 * Не желательно использовать "табличные" теги: table, tr, td, tbody
 * Запрещено использование устаревших тегов: font, blink и прочее.
 * У каждого тега, который будет иметь визуальное представление на странице, должен быть CSS класс (полное покрытие тегов классами)
