@@ -25,7 +25,7 @@
 * не должны использоваться html-entities, кроме <, >, &;
 * рекомендуется не указывать типы для тегов script и link;
 * рекомендуется пропускать строку перед блоками, списками, таблицами и т.д.;
-* должны использоваться двойные кавычки в атрибутах html.
+* должны использоваться двойные кавычки в атрибутах HTML.
 
 #### Рекомендуется использовать теги html5
 * article - выделение смысловой самостоятельной единицы (обычно блока);
@@ -57,11 +57,11 @@
 
 Хорошо:
 
-    <article class="card card_type_org card_spec_edu" itemscope itemtype="http://schema.org/EducationalOrganization">
-        <header class="card__header">
-            <h1 class="card__name" itemprop="name">Школа №176</h1>
+    <article class="dg-card dg-card_type_org dg-card_spec_edu" itemscope itemtype="http://schema.org/EducationalOrganization">
+        <header class="dg-card__header">
+            <h1 class="dg-card__name" itemprop="name">Школа №176</h1>
         </header>
-        <address class="card__address" itemprop="streetAddress">Красный проспект, д. 348</address>
+        <address class="dg-card__address" itemprop="streetAddress">Красный проспект, д. 348</address>
     </article>
 
 Приветствуется минимизация DOM дерева (исключение различных оберток, оболочек, разделителей, однопиксельных gif-файлов и т.п.).
