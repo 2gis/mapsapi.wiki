@@ -34,7 +34,7 @@ sudo apt-get install nodejs
 
 # Установка Grunt
 ```bash
-npm install -g grunt-cli
+sudo npm install -g grunt-cli
 ```
 
 ***
