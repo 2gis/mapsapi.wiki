@@ -25,7 +25,7 @@ export PATH=/usr/local/bin/node:$PATH
 ### Using deb-package
 ```bash
 sudo apt-get install python-software-properties
-sudo add-apt-repository ppa:jerome-etienne/neoip
+sudo add-apt-repository -y ppa:chris-lea/node.js
 sudo apt-get update
 sudo apt-get install nodejs
 ```
