@@ -1,5 +1,3 @@
-# Установка окружения на разных системах:
-
 ## Windows
 1. Устанавливаем Nodejs с помощью [Nodejs Installer](http://nodejs.org/download/)
 2. Для установки Grunt в командной строке выполняем
