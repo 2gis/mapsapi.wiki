@@ -1,13 +1,3 @@
-## Windows
-1. Устанавливаем Nodejs с помощью [Nodejs Installer](http://nodejs.org/download/)
-2. Для установки Grunt в командной строке выполняем
-```bash
-npm install -g grunt-cli
-```
-3. Устанавливаем PhantomJS с помощью [PhantomJS Installer](http://phantomjs.org/download.html)
-
-Окружение готово к работе (:
-
 ## Mac OS X
 
 1. Устанавливаем Nodejs с помощью [Nodejs Installer](http://nodejs.org/download/). Или с помощью homebrew:
@@ -46,3 +36,11 @@ sudo ln -s /usr/local/share/phantomjs-1.8.1-linux-x86_64/bin/phantomjs /usr/loca
 sudo ln -s /usr/local/share/phantomjs-1.8.1-linux-x86_64/bin/phantomjs /usr/bin/phantomjs
 sudo apt-get install libfontconfig1
 ```
+## Windows
+
+1. Устанавливаем Nodejs с помощью [Nodejs Installer](http://nodejs.org/download/)
+2. Для установки Grunt в командной строке выполняем
+```bash
+npm install -g grunt-cli
+```
+3. Для установки PhantomJS качаем [архив](http://phantomjs.org/download.html), распаковываем, указываем путь к нему в переменной среды path.
