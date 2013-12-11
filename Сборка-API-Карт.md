@@ -2,21 +2,22 @@
 Утилита для сборки располагается в папке _build_ и позволяет получить готовое приложение с необходимым набором плагинов. Помимо сборки с помощью CLI/grunt осуществляется минификация и проверка кода на соответствие соглашениям.
 
 ## Конфигурация
-* _config.js_ – описание путей/настроек для утилиты
-* _deps.js_ – список зависимостей модулей
-* _hintrc.js_ – настройки JSHint
+* _build/config.js_ – описание путей/настроек для утилиты
+* _build/deps.js_ – список зависимостей модулей
+* _.jshintrc_ – настройки JSHint
 
 ## Проверка исходного кода с помощью JSHint
 ```bash
-grunt lint
+grunt hint
 ```
 
 В случае ошибки отображается путь к файлу, номер строки, колонки и сообщение, например:
 
 ```bash
-./src/ProjectDetector/src/ProjectDetector.js  line 13 col 23	 Missing space after ':'.
-./src/ProjectDetector/src/ProjectDetector.js  line 17 col 13	 Missing space after ':'.
-./src/ProjectDetector/src/ProjectDetector.js  line 18 col 13	 Missing space after ':'.
+Linting src/DGCustomization/src/DGPopup.js ...ERROR
+[L13:C1] W015: Expected '=' to have an indentation at 5 instead at 1.
+[L13:C1] E030: Expected an identifier and instead saw '='.
+[L13:C2] W033: Missing semicolon.
 ```
 
 [JSHint]: http://jshint.com/docs/
