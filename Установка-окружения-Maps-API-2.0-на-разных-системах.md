@@ -2,7 +2,7 @@
 
 ## Windows
 1. Устанавливаем Nodejs с помощью [Nodejs Installer](http://nodejs.org/download/)
-2. Для установки Grunt в коммандной строке выполняем
+2. Для установки Grunt в командной строке выполняем
 ```bash
 npm install -g grunt-cli
 ```
@@ -16,7 +16,7 @@ npm install -g grunt-cli
 ```bash
 brew install node
 ```
-2. Для установки Grunt в коммандной строке выполняем
+2. Для установки Grunt в командной строке выполняем
 ```bash
 npm install -g grunt-cli
 ```
@@ -34,7 +34,7 @@ sudo add-apt-repository -y ppa:chris-lea/node.js
 sudo apt-get update
 sudo apt-get install nodejs
 ```
-2. Для установки Grunt в коммандной строке выполняем
+2. Для установки Grunt в командной строке выполняем
 ```bash
 npm install -g grunt-cli
 ```
