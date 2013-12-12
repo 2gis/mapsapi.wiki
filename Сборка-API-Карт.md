@@ -52,7 +52,7 @@ grunt build -m Module1,Module2,Module3
 Например:
 
 ```bash
-grunt build -m DGFullscreen,DGJSONP
+grunt build -m DGGeoclicker, DGLocation
 ```
 
 #### Cборка API по заранее описанным пакетами:
