@@ -45,20 +45,20 @@ grunt build
 #### Cборка API с указанием необходимых модулей:
 
 ```bash
-grunt build -m Module1,Module2,Module3
+grunt build -mod Module1,Module2,Module3
 ```
 где _Module1,Module2,Module3_ - названия модулей API. 
 
 Например:
 
 ```bash
-grunt build -m DGGeoclicker, DGLocation
+grunt build -mod DGGeoclicker, DGLocation
 ```
 
 #### Cборка API по заранее описанным пакетами:
 
 ```bash
-grunt build -p package_name
+grunt build -pkg package_name
 ```
 
 где _package_name_ - имя пакета. Список и описание доступных пакетов находится в файле _[build/packs.js](https://github.com/2gis/maps-api-2.0/blob/master/build/packs.js)_.
@@ -66,7 +66,7 @@ grunt build -p package_name
 Пример:
 
 ```bash
-grunt build -p online
+grunt build -pkg online
 ```
 
 ##### Описание вывода в консоль
@@ -107,23 +107,36 @@ Build modules:
   * BoxZoom
   * Keyboard
   * MarkerDrag
-  * ControlZoom
   * ControlAttrib
+  * ControlZoom
   * ControlScale
   * ControlLayers
   * AnimationTimer
   * Geolocation
-  + DGDivIcon (deps of DGCore)
   * DGCore
-  * DGLayer
-  * JSONP
-  * ProjectDetector
-  * Localization
+  * DGWhen
+  * DGAjax
+  * DGLabel
+  * DGWkt
+  + DGLocale (deps of DGCustomization)
+  + DGRoundControl (deps of DGCustomization)
+  * DGCustomization
+  + DGTemplate (deps of DGAttribution)
+  * DGAttribution
+  * DGFullScreen
+  * DGTileLayer
+  * DGProjectDetector
+  * DGMeta
+  * DGPoi
+  * DGBuildings
+  * DGGeoclicker
+  * DGEntrance
+  * DGLocation
 
 
-Concatenating JS in 42 modules...
+Concatenating JS in 56 modules...
 
-Concatenating CSS in 2 modules...
+Concatenating CSS in 7 modules...
 
 Compressing JS...
 
