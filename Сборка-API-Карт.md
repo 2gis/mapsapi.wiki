@@ -69,23 +69,6 @@ grunt build -p package_name
 grunt build -p online
 ```
 
-#### Полная публичная сборка:
-
-```bash
-grunt build -p public
-```
-
-Результат (файлы хранятся в git):
-
-* _public/js/dg-map-src.js_ (исходный js код)
-* _public/js/dg-map.js_ (минимизированный js код)
-* _public/css/dg-map-src.css_ (исходный css код без хаков для IE8)
-* _public/css/dg-map-src-full.css_ (исходный css код c хаками для IE8)
-* _public/css/dg-map-src-ie.css_ (исходный css код хаков для IE8)
-* _public/css/dg-map.css_ (минимизированный css код без хаков для IE8)
-* _public/css/dg-map-full.css_ (минимизированный css код c хаками для IE8)
-* _public/css/dg-map-ie.css_ (минимизированный css код хаков для IE8)
-
 ##### Описание вывода в консоль
 
 При выполнении сборки весь процесс сопровождается выводом сообщений к консоль.
