@@ -45,20 +45,20 @@ grunt build
 #### Cборка API с указанием необходимых модулей:
 
 ```bash
-grunt build -mod Module1,Module2,Module3
+grunt build --mod=Module1,Module2,Module3
 ```
 где _Module1,Module2,Module3_ - названия модулей API. 
 
 Например:
 
 ```bash
-grunt build -mod DGGeoclicker, DGLocation
+grunt build --mod=DGGeoclicker,DGLocation
 ```
 
 #### Cборка API по заранее описанным пакетами:
 
 ```bash
-grunt build -pkg package_name
+grunt build --pkg=package_name
 ```
 
 где _package_name_ - имя пакета. Список и описание доступных пакетов находится в файле _[build/packs.js](https://github.com/2gis/maps-api-2.0/blob/master/build/packs.js)_.
@@ -66,7 +66,19 @@ grunt build -pkg package_name
 Пример:
 
 ```bash
-grunt build -pkg online
+grunt build --pkg=online
+```
+
+#### Cборка API с кастомной темой:
+
+```bash
+grunt build --skin=skin_name
+```
+
+при разработке плагина можно создать любую новую тему для него, если запрашиваемая тема не будет найдена, для плагина применится дефолтная 'light'. В базовой поставке доступны 2 темы 'light' и 'dark'. Чтобы сделать сборку исходиников с темной темой, нужно передать прараметр skin:
+
+```bash
+grunt build --skin=dark
 ```
 
 ##### Описание вывода в консоль
