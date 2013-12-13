@@ -43,4 +43,4 @@ sudo apt-get install libfontconfig1
 ```bash
 npm install -g grunt-cli
 ```
-3. Для установки PhantomJS качаем [архив](http://phantomjs.org/download.html), распаковываем, указываем путь к нему в переменной среды path.
+3. Для установки PhantomJS качаем [архив](http://phantomjs.org/download.html), распаковываем в C:\Program Files\PhantomJS\
