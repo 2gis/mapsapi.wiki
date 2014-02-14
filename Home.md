@@ -11,9 +11,3 @@
 * **[Тесты](https://github.com/2gis/maps-api-2.0/wiki/Тесты)**
  * [Структура файлов с тестами](https://github.com/2gis/maps-api-2.0/wiki/%D0%A2%D0%B5%D1%81%D1%82%D1%8B#%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-%D1%81-%D1%82%D0%B5%D1%81%D1%82%D0%B0%D0%BC%D0%B8)
  * [Запуск тестов](https://github.com/2gis/maps-api-2.0/wiki/%D0%A2%D0%B5%D1%81%D1%82%D1%8B#%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2)
-* **[Генерация и структура документации](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)**
- * [Структура файлов с документацией](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)
- * [Генерация документации](https://github.com/2gis/maps-api-2.0/wiki/Документация-пользователя)
-* **[Code Style](https://github.com/2gis/maps-api-2.0/wiki/Code-style)**
- * [JS](https://github.com/2gis/maps-api-2.0/wiki/Code-style#js)
- * [HTML/CSS](https://github.com/2gis/maps-api-2.0/wiki/Code-style#htmlcss)
