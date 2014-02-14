@@ -1,23 +1,22 @@
 ## Возможности
-Утилита для сборки располагается в папке _build_ и позволяет получить готовое приложение с необходимым набором плагинов. Помимо сборки с помощью CLI/grunt осуществляется минификация и проверка кода на соответствие соглашениям.
+Полная сборка приложения осуществляется с помощью ```bash gulp build```. Команда принимает параметры, которые позволяют получить готовое приложение с необходимым набором плагинов.
 
 ## Конфигурация
-* _build/config.js_ – описание путей/настроек для утилиты
 * _build/deps.js_ – список зависимостей модулей
 * _.jshintrc_ – настройки JSHint
 
 ## Проверка исходного кода с помощью JSHint
 ```bash
-grunt hint
+gulp lint
 ```
 
 В случае ошибки отображается путь к файлу, номер строки, колонки и сообщение, например:
 
 ```bash
-Linting src/DGCustomization/src/DGPopup.js ...ERROR
-[L13:C1] W015: Expected '=' to have an indentation at 5 instead at 1.
-[L13:C1] E030: Expected an identifier and instead saw '='.
-[L13:C2] W033: Missing semicolon.
+/home/dlutsik/projects/mapsapi-folder/src/DGGeoclicker/src/Controller.js
+  line 12  col 21  Expected ':' and instead saw '/'.
+
+✖ 1 problem
 ```
 
 [JSHint]: http://jshint.com/docs/
@@ -27,38 +26,38 @@ Linting src/DGCustomization/src/DGPopup.js ...ERROR
 #### Базовая команда, результатом которой будет полная сборка API:
 
 ```bash
-grunt build
+gulp build
 ```
 
 Результат (файлы игнорируются git):
 
-* _public/js/dg-map-src.js_ (исходный js код)
-* _public/js/dg-map.js_ (минимизированный js код)
-* _public/css/dg-map-src.css_ (исходный css код без хаков для IE8)
-* _public/css/dg-map-src-full.css_ (исходный css код c хаками для IE8)
-* _public/css/dg-map-src-ie.css_ (исходный css код хаков для IE8)
-* _public/css/dg-map.css_ (минимизированный css код без хаков для IE8)
-* _public/css/dg-map-full.css_ (минимизированный css код c хаками для IE8)
-* _public/css/dg-map-ie.css_ (минимизированный css код хаков для IE8)
+* _public/js/script.js_ (исходный js код)
+* _public/js/script.min.js_ (минимизированный js код)
+* _public/css/styles.css_ (исходный css код без хаков для IE8)
+* _public/css/styles.full.css_ (исходный css код c хаками для IE8)
+* _public/css/styles.ie.css_ (исходный css код хаков для IE8)
+* _public/css/styles.min.css_ (минимизированный css код без хаков для IE8)
+* _public/css/styles.full.min.css_ (минимизированный css код c хаками для IE8)
+* _public/css/styles.ie.min.css_ (минимизированный css код хаков для IE8)
 
 
 #### Cборка API с указанием необходимых модулей:
 
 ```bash
-grunt build --mod=Module1,Module2,Module3
+gulp build --pkg=Module1,Module2,Module3
 ```
 где _Module1,Module2,Module3_ - названия модулей API. 
 
 Например:
 
 ```bash
-grunt build --mod=DGGeoclicker,DGLocation
+gulp build --pkg=DGGeoclicker,DGLocation
 ```
 
 #### Cборка API по заранее описанным пакетами:
 
 ```bash
-grunt build --pkg=package_name
+gulp build --pkg=package_name
 ```
 
 где _package_name_ - имя пакета. Список и описание доступных пакетов находится в файле _[build/packs.js](https://github.com/2gis/maps-api-2.0/blob/master/build/packs.js)_.
@@ -66,101 +65,19 @@ grunt build --pkg=package_name
 Пример:
 
 ```bash
-grunt build --pkg=online
+gulp build --pkg=light
 ```
 
 #### Cборка API с кастомной темой:
 
 ```bash
-grunt build --skin=skin_name
+gulp build --skin=skin_name
 ```
 
 при разработке плагина можно создать любую новую тему для него, если запрашиваемая тема не будет найдена, для плагина применится дефолтная 'light'. В базовой поставке доступны 2 темы 'light' и 'dark'. Чтобы сделать сборку исходников с темной темой, нужно передать параметр skin:
 
 ```bash
-grunt build --skin=dark
-```
-
-##### Описание вывода в консоль
-
-При выполнении сборки весь процесс сопровождается выводом сообщений к консоль.
-
-Пример:
-
-```bash
-Build modules:
-  * Core
-  * EPSG3395
-  * TileLayer
-  * TileLayerWMS
-  * TileLayerCanvas
-  * ImageOverlay
-  * Marker
-  * DivIcon
-  * Popup
-  * LayerGroup
-  * FeatureGroup
-  * Path
-  * PathVML
-  + Polyline (deps of PathCanvas)
-  + Polygon (deps of PathCanvas)
-  + Circle (deps of PathCanvas)
-  * PathCanvas
-  * MultiPoly
-  * Rectangle
-  * CircleMarker
-  * VectorsCanvas
-  * GeoJSON
-  * MapDrag
-  * MouseZoom
-  + AnimationPan (deps of AnimationZoom)
-  + AnimationZoom (deps of TouchZoom)
-  * TouchZoom
-  * BoxZoom
-  * Keyboard
-  * MarkerDrag
-  * ControlAttrib
-  * ControlZoom
-  * ControlScale
-  * ControlLayers
-  * AnimationTimer
-  * Geolocation
-  * DGCore
-  * DGWhen
-  * DGAjax
-  * DGLabel
-  * DGWkt
-  + DGLocale (deps of DGCustomization)
-  + DGRoundControl (deps of DGCustomization)
-  * DGCustomization
-  + DGTemplate (deps of DGAttribution)
-  * DGAttribution
-  * DGFullScreen
-  * DGTileLayer
-  * DGProjectDetector
-  * DGMeta
-  * DGPoi
-  * DGBuildings
-  * DGGeoclicker
-  * DGEntrance
-  * DGLocation
-
-
-Concatenating JS in 56 modules...
-
-Concatenating CSS in 7 modules...
-
-Compressing JS...
-
-   Uncompressed size: 208.0 KB
-   Compressed size:   116.6 KB
-
-Compressing CSS...
-
-   Uncompressed size: 15.4 KB
-   Compressed size:   12.2 KB
-
-Build successfully completed!
+gulp build --skin=dark
 ```
 
 ## Запуск веб-сервиса раздачи API
@@ -173,7 +90,6 @@ node app
 Результат:
 
 ```bash
-Load source files successfully completed
 Maps API 2.0 server listening on port 3000
 ```
 
