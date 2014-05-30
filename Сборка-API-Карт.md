@@ -80,6 +80,15 @@ gulp build --skin=skin_name
 gulp build --skin=dark
 ```
 
+#### Виды представления графики в сборке API:
+
+```bash
+gulp build --sprite=false/true
+```
+
+По умолчанию мы собираем style.css с svg иконками закодированными в base64, а style.full.css с иконками объединенными в спрайт. Можно принудительно задать способ представления графики параметром sprite.
+
+
 ## Запуск веб-сервиса раздачи API
 ### Запуск
 
@@ -100,5 +109,5 @@ Maps API 2.0 server listening on port 3000
 Конфигурация веб-сервиса описывается в файле [config.main.json](https://github.com/yarikos/DG.MapsAPI/blob/master/config.main.json), в котором заданы настройки по умолчанию, для переопределения параметров по умолчанию необходимо создать аналогичный файл config.local.json и переопределить нужные параметры, например:
 
     {
-        "BASE_URL": "http://maps.api.2gis.local/2.0"
+        "DEFAULT_LANG": "en"
     }
