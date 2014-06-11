@@ -65,7 +65,7 @@ gulp build --pkg=package_name
 Пример:
 
 ```bash
-gulp build --pkg=light
+gulp build --pkg=basic
 ```
 
 #### Cборка API с кастомной темой:
