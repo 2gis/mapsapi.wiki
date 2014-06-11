@@ -96,10 +96,15 @@ gulp build --sprite=false/true
 node app
 ```
 
-Результат:
+Пример вывода в консоль:
 
 ```bash
-Maps API 2.0 server listening on port 3000
+Maps API 2.0 server will run in 4 threads. Spawning the new processes...
+PID #15372 started!
+PID #15374 started!
+PID #15375 started!
+PID #15377 started!
+Maps API 2.0 server listening on 3000
 ```
 
 После запуска приложение доступно по адресу:
